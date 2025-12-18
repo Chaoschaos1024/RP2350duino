@@ -11,8 +11,8 @@
 
 🌍 **Language** / **语言选择**
   
-[![English](https://img.shields.io/badge/English-blue?style=for-the-badge)](README.md)
-[![中文](https://img.shields.io/badge/中文-red?style=for-the-badge)](README.zh.md)
+[![中文](https://img.shields.io/badge/中文-red?style=for-the-badge)](readme.md)
+[![English](https://img.shields.io/badge/English-blue?style=for-the-badge)](readme.en.md)
 
 </div>
 
